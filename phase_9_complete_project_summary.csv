@@ -1,0 +1,23 @@
+category,value
+Dataset,CIC-IDS2017
+Processed datasets,8
+Processed observations,2830743
+Original feature space,70
+Final feature space,30
+Feature reduction,57.142857
+Training observations,240000
+Held-out test observations,60000
+Final classifier,Random Forest
+Final classifier trees,200
+Accuracy,0.998283
+Balanced Accuracy,0.855136
+Macro F1,0.835548
+Misclassifications,103
+Error rate (%),0.171667
+PCA 90% dimensions,17
+PCA 95% dimensions,20
+PCA 99% dimensions,25
+Primary PCA dimensions,20
+Strongest PCA component,PC10
+Strongest PCA effect size,0.622828
+High-stability features,7

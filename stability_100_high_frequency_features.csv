@@ -1,0 +1,301 @@
+method,feature_count,feature,selection_frequency
+ANOVA,10,Bwd Packet Length Std,1.0
+ANOVA,10,Bwd Packet Length Mean,1.0
+ANOVA,10,Avg Bwd Segment Size,1.0
+ANOVA,10,Bwd Packet Length Max,1.0
+ANOVA,10,Packet Length Std,0.98
+ANOVA,10,Fwd IAT Std,0.97
+ANOVA,10,Max Packet Length,0.96
+ANOVA,10,Packet Length Variance,0.96
+ANOVA,10,Idle Min,0.88
+ANOVA,10,Idle Mean,0.81
+ANOVA,10,Average Packet Size,0.17
+ANOVA,10,Packet Length Mean,0.06
+ANOVA,10,Fwd Header Length.1,0.04
+ANOVA,10,Fwd Header Length,0.04
+ANOVA,10,Subflow Bwd Bytes,0.04
+ANOVA,10,Total Length of Bwd Packets,0.03
+ANOVA,10,Total Fwd Packets,0.03
+ANOVA,10,Subflow Fwd Packets,0.03
+ANOVA,10,Total Length of Fwd Packets,0.0
+ANOVA,10,Total Backward Packets,0.0
+ANOVA,10,Destination Port,0.0
+ANOVA,10,Flow Duration,0.0
+ANOVA,10,Fwd IAT Mean,0.0
+ANOVA,10,Fwd IAT Total,0.0
+ANOVA,10,Flow IAT Min,0.0
+ANOVA,10,Fwd IAT Max,0.0
+ANOVA,10,Bwd IAT Mean,0.0
+ANOVA,10,Bwd IAT Std,0.0
+ANOVA,10,Fwd Packet Length Std,0.0
+ANOVA,10,Fwd Packet Length Max,0.0
+ANOVA,20,Average Packet Size,1.0
+ANOVA,20,Max Packet Length,1.0
+ANOVA,20,Fwd IAT Std,1.0
+ANOVA,20,Bwd Packet Length Max,1.0
+ANOVA,20,Bwd Packet Length Std,1.0
+ANOVA,20,Bwd Packet Length Mean,1.0
+ANOVA,20,Avg Bwd Segment Size,1.0
+ANOVA,20,Idle Min,1.0
+ANOVA,20,Idle Max,1.0
+ANOVA,20,Idle Mean,1.0
+ANOVA,20,Packet Length Variance,1.0
+ANOVA,20,Packet Length Std,1.0
+ANOVA,20,Packet Length Mean,0.99
+ANOVA,20,Fwd IAT Max,0.99
+ANOVA,20,Flow IAT Max,0.99
+ANOVA,20,PSH Flag Count,0.96
+ANOVA,20,Fwd IAT Total,0.96
+ANOVA,20,Flow IAT Std,0.96
+ANOVA,20,Flow Duration,0.94
+ANOVA,20,FIN Flag Count,0.47
+ANOVA,20,Active Min,0.22
+ANOVA,20,Flow IAT Mean,0.2
+ANOVA,20,Active Mean,0.06
+ANOVA,20,Fwd Header Length,0.05
+ANOVA,20,Fwd Header Length.1,0.04
+ANOVA,20,Total Length of Bwd Packets,0.04
+ANOVA,20,Total Fwd Packets,0.04
+ANOVA,20,Subflow Bwd Bytes,0.04
+ANOVA,20,Subflow Fwd Packets,0.03
+ANOVA,20,Flow IAT Min,0.01
+ANOVA,30,Flow Duration,1.0
+ANOVA,30,Flow IAT Max,1.0
+ANOVA,30,Flow IAT Std,1.0
+ANOVA,30,Bwd Packet Length Max,1.0
+ANOVA,30,Bwd Packet Length Std,1.0
+ANOVA,30,Bwd Packet Length Mean,1.0
+ANOVA,30,Idle Min,1.0
+ANOVA,30,Idle Max,1.0
+ANOVA,30,Avg Bwd Segment Size,1.0
+ANOVA,30,Average Packet Size,1.0
+ANOVA,30,PSH Flag Count,1.0
+ANOVA,30,Fwd IAT Total,1.0
+ANOVA,30,Fwd IAT Max,1.0
+ANOVA,30,Fwd IAT Std,1.0
+ANOVA,30,Max Packet Length,1.0
+ANOVA,30,Idle Mean,1.0
+ANOVA,30,Packet Length Std,1.0
+ANOVA,30,Packet Length Mean,1.0
+ANOVA,30,Packet Length Variance,1.0
+ANOVA,30,FIN Flag Count,0.99
+ANOVA,30,Flow IAT Mean,0.98
+ANOVA,30,ACK Flag Count,0.96
+ANOVA,30,Bwd IAT Std,0.96
+ANOVA,30,min_seg_size_forward,0.96
+ANOVA,30,Fwd IAT Mean,0.91
+ANOVA,30,Min Packet Length,0.9
+ANOVA,30,Bwd Packet Length Min,0.86
+ANOVA,30,Active Min,0.82
+ANOVA,30,Active Mean,0.76
+ANOVA,30,Bwd IAT Max,0.65
+ANOVA,40,Flow Duration,1.0
+ANOVA,40,Flow IAT Max,1.0
+ANOVA,40,Bwd Packet Length Max,1.0
+ANOVA,40,Bwd Packet Length Min,1.0
+ANOVA,40,Bwd Packet Length Mean,1.0
+ANOVA,40,Bwd Packet Length Std,1.0
+ANOVA,40,Avg Bwd Segment Size,1.0
+ANOVA,40,Average Packet Size,1.0
+ANOVA,40,PSH Flag Count,1.0
+ANOVA,40,ACK Flag Count,1.0
+ANOVA,40,min_seg_size_forward,1.0
+ANOVA,40,Fwd IAT Total,1.0
+ANOVA,40,Flow IAT Mean,1.0
+ANOVA,40,Flow IAT Std,1.0
+ANOVA,40,Fwd IAT Mean,1.0
+ANOVA,40,Bwd IAT Max,1.0
+ANOVA,40,Min Packet Length,1.0
+ANOVA,40,Max Packet Length,1.0
+ANOVA,40,Bwd IAT Std,1.0
+ANOVA,40,Fwd IAT Std,1.0
+ANOVA,40,Fwd IAT Max,1.0
+ANOVA,40,Packet Length Mean,1.0
+ANOVA,40,FIN Flag Count,1.0
+ANOVA,40,Packet Length Variance,1.0
+ANOVA,40,Packet Length Std,1.0
+ANOVA,40,Idle Max,1.0
+ANOVA,40,Idle Min,1.0
+ANOVA,40,Idle Mean,1.0
+ANOVA,40,Active Mean,0.98
+ANOVA,40,Flow IAT Min,0.96
+ANOVA,50,Destination Port,1.0
+ANOVA,50,Flow Duration,1.0
+ANOVA,50,Bwd Packet Length Max,1.0
+ANOVA,50,Bwd Packet Length Min,1.0
+ANOVA,50,Bwd Packet Length Mean,1.0
+ANOVA,50,Bwd Packet Length Std,1.0
+ANOVA,50,Active Mean,1.0
+ANOVA,50,Init_Win_bytes_forward,1.0
+ANOVA,50,Idle Min,1.0
+ANOVA,50,Idle Max,1.0
+ANOVA,50,Flow IAT Max,1.0
+ANOVA,50,Flow IAT Min,1.0
+ANOVA,50,Flow IAT Mean,1.0
+ANOVA,50,Flow IAT Std,1.0
+ANOVA,50,Fwd IAT Total,1.0
+ANOVA,50,Fwd IAT Mean,1.0
+ANOVA,50,Min Packet Length,1.0
+ANOVA,50,Max Packet Length,1.0
+ANOVA,50,Bwd IAT Std,1.0
+ANOVA,50,Bwd IAT Max,1.0
+ANOVA,50,Fwd IAT Max,1.0
+ANOVA,50,Fwd IAT Std,1.0
+ANOVA,50,min_seg_size_forward,1.0
+ANOVA,50,Average Packet Size,1.0
+ANOVA,50,PSH Flag Count,1.0
+ANOVA,50,ACK Flag Count,1.0
+ANOVA,50,Idle Mean,1.0
+ANOVA,50,Idle Std,1.0
+ANOVA,50,Active Max,1.0
+ANOVA,50,Avg Bwd Segment Size,1.0
+Random Forest,10,Destination Port,1.0
+Random Forest,10,Init_Win_bytes_backward,1.0
+Random Forest,10,Bwd Packets/s,0.99
+Random Forest,10,Flow IAT Mean,0.89
+Random Forest,10,Flow Packets/s,0.78
+Random Forest,10,min_seg_size_forward,0.72
+Random Forest,10,Init_Win_bytes_forward,0.65
+Random Forest,10,Fwd IAT Mean,0.53
+Random Forest,10,Flow IAT Max,0.53
+Random Forest,10,Flow IAT Std,0.46
+Random Forest,10,Flow Duration,0.34
+Random Forest,10,Fwd Packets/s,0.3
+Random Forest,10,Packet Length Mean,0.24
+Random Forest,10,Fwd IAT Std,0.18
+Random Forest,10,Fwd IAT Max,0.18
+Random Forest,10,Fwd Packet Length Max,0.17
+Random Forest,10,Max Packet Length,0.15
+Random Forest,10,Fwd IAT Min,0.14
+Random Forest,10,Flow IAT Min,0.13
+Random Forest,10,Average Packet Size,0.09
+Random Forest,10,Fwd Packet Length Std,0.07
+Random Forest,10,Fwd Packet Length Mean,0.07
+Random Forest,10,Bwd Header Length,0.06
+Random Forest,10,Total Length of Fwd Packets,0.06
+Random Forest,10,Avg Fwd Segment Size,0.05
+Random Forest,10,Fwd IAT Total,0.05
+Random Forest,10,Bwd Packet Length Min,0.03
+Random Forest,10,Packet Length Std,0.02
+Random Forest,10,Bwd Packet Length Max,0.02
+Random Forest,10,Subflow Fwd Bytes,0.02
+Random Forest,20,Destination Port,1.0
+Random Forest,20,Bwd Packets/s,1.0
+Random Forest,20,Init_Win_bytes_backward,1.0
+Random Forest,20,Flow Packets/s,0.99
+Random Forest,20,Flow IAT Mean,0.99
+Random Forest,20,Init_Win_bytes_forward,0.97
+Random Forest,20,min_seg_size_forward,0.97
+Random Forest,20,Flow IAT Max,0.96
+Random Forest,20,Flow IAT Std,0.95
+Random Forest,20,Fwd IAT Mean,0.88
+Random Forest,20,Flow Duration,0.88
+Random Forest,20,Packet Length Mean,0.86
+Random Forest,20,Fwd Packets/s,0.84
+Random Forest,20,Fwd IAT Max,0.71
+Random Forest,20,Average Packet Size,0.7
+Random Forest,20,Fwd IAT Std,0.66
+Random Forest,20,Fwd Packet Length Max,0.55
+Random Forest,20,Max Packet Length,0.48
+Random Forest,20,Fwd IAT Min,0.45
+Random Forest,20,Fwd IAT Total,0.41
+Random Forest,20,Total Length of Fwd Packets,0.37
+Random Forest,20,Subflow Fwd Bytes,0.36
+Random Forest,20,Bwd Packet Length Min,0.34
+Random Forest,20,Flow Bytes/s,0.32
+Random Forest,20,Bwd Header Length,0.29
+Random Forest,20,Flow IAT Min,0.28
+Random Forest,20,Avg Fwd Segment Size,0.25
+Random Forest,20,Fwd Packet Length Mean,0.24
+Random Forest,20,Bwd Packet Length Mean,0.17
+Random Forest,20,Fwd Header Length,0.13
+Random Forest,30,Destination Port,1.0
+Random Forest,30,Init_Win_bytes_backward,1.0
+Random Forest,30,Bwd Packets/s,1.0
+Random Forest,30,Flow Packets/s,1.0
+Random Forest,30,Fwd IAT Mean,1.0
+Random Forest,30,Flow IAT Mean,1.0
+Random Forest,30,Init_Win_bytes_forward,1.0
+Random Forest,30,min_seg_size_forward,1.0
+Random Forest,30,Packet Length Mean,1.0
+Random Forest,30,Fwd Packets/s,0.99
+Random Forest,30,Flow IAT Max,0.99
+Random Forest,30,Flow IAT Std,0.98
+Random Forest,30,Average Packet Size,0.98
+Random Forest,30,Flow Duration,0.97
+Random Forest,30,Fwd IAT Max,0.97
+Random Forest,30,Fwd Packet Length Max,0.94
+Random Forest,30,Fwd IAT Std,0.92
+Random Forest,30,Total Length of Fwd Packets,0.92
+Random Forest,30,Fwd IAT Total,0.91
+Random Forest,30,Subflow Fwd Bytes,0.86
+Random Forest,30,Bwd Header Length,0.81
+Random Forest,30,Flow Bytes/s,0.77
+Random Forest,30,Max Packet Length,0.76
+Random Forest,30,Bwd Packet Length Min,0.68
+Random Forest,30,Fwd IAT Min,0.67
+Random Forest,30,Avg Fwd Segment Size,0.64
+Random Forest,30,Fwd Packet Length Mean,0.62
+Random Forest,30,Bwd Packet Length Mean,0.59
+Random Forest,30,Avg Bwd Segment Size,0.57
+Random Forest,30,Packet Length Std,0.57
+Random Forest,40,Destination Port,1.0
+Random Forest,40,Flow Duration,1.0
+Random Forest,40,Total Length of Fwd Packets,1.0
+Random Forest,40,Fwd IAT Total,1.0
+Random Forest,40,Flow IAT Std,1.0
+Random Forest,40,Flow IAT Max,1.0
+Random Forest,40,Bwd Header Length,1.0
+Random Forest,40,Fwd Packets/s,1.0
+Random Forest,40,Init_Win_bytes_backward,1.0
+Random Forest,40,Fwd IAT Mean,1.0
+Random Forest,40,Flow IAT Mean,1.0
+Random Forest,40,Flow Packets/s,1.0
+Random Forest,40,Bwd Packets/s,1.0
+Random Forest,40,Fwd IAT Max,1.0
+Random Forest,40,Subflow Fwd Bytes,1.0
+Random Forest,40,min_seg_size_forward,1.0
+Random Forest,40,Average Packet Size,1.0
+Random Forest,40,Init_Win_bytes_forward,1.0
+Random Forest,40,Packet Length Mean,1.0
+Random Forest,40,Fwd Packet Length Max,0.99
+Random Forest,40,Fwd IAT Std,0.99
+Random Forest,40,Flow Bytes/s,0.99
+Random Forest,40,Max Packet Length,0.99
+Random Forest,40,Fwd IAT Min,0.96
+Random Forest,40,Fwd Packet Length Mean,0.96
+Random Forest,40,Bwd Packet Length Min,0.96
+Random Forest,40,Packet Length Variance,0.95
+Random Forest,40,Avg Fwd Segment Size,0.95
+Random Forest,40,Packet Length Std,0.94
+Random Forest,40,Bwd Packet Length Mean,0.94
+Random Forest,50,Destination Port,1.0
+Random Forest,50,Flow Duration,1.0
+Random Forest,50,Total Length of Bwd Packets,1.0
+Random Forest,50,Total Length of Fwd Packets,1.0
+Random Forest,50,Fwd Packet Length Mean,1.0
+Random Forest,50,Fwd Packet Length Max,1.0
+Random Forest,50,Bwd Header Length,1.0
+Random Forest,50,Bwd Packets/s,1.0
+Random Forest,50,Bwd Packet Length Mean,1.0
+Random Forest,50,Bwd Packet Length Min,1.0
+Random Forest,50,Flow IAT Std,1.0
+Random Forest,50,Flow IAT Mean,1.0
+Random Forest,50,Flow Packets/s,1.0
+Random Forest,50,Flow Bytes/s,1.0
+Random Forest,50,Flow IAT Max,1.0
+Random Forest,50,Fwd IAT Total,1.0
+Random Forest,50,Fwd IAT Mean,1.0
+Random Forest,50,Fwd Packets/s,1.0
+Random Forest,50,Max Packet Length,1.0
+Random Forest,50,Fwd Header Length,1.0
+Random Forest,50,Fwd IAT Max,1.0
+Random Forest,50,Fwd IAT Std,1.0
+Random Forest,50,Subflow Fwd Bytes,1.0
+Random Forest,50,Avg Bwd Segment Size,1.0
+Random Forest,50,Avg Fwd Segment Size,1.0
+Random Forest,50,Average Packet Size,1.0
+Random Forest,50,min_seg_size_forward,1.0
+Random Forest,50,Subflow Bwd Bytes,1.0
+Random Forest,50,Init_Win_bytes_backward,1.0
+Random Forest,50,Init_Win_bytes_forward,1.0

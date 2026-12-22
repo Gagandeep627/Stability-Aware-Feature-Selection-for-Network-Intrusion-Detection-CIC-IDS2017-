@@ -1,0 +1,49 @@
+{
+  "experiment": "100-repetition feature-selection stability analysis",
+  "dataset": "CIC-IDS2017",
+  "processed_files": [
+    "Friday-WorkingHours-Afternoon-DDos._clean.csv",
+    "Friday-WorkingHours-Afternoon-PortScan._clean.csv",
+    "Friday-WorkingHours-Morning._clean.csv",
+    "Monday-WorkingHours._clean.csv",
+    "Thursday-WorkingHours-Afternoon-Infilteration._clean.csv",
+    "Thursday-WorkingHours-Morning-WebAttacks._clean.csv",
+    "Tuesday-WorkingHours._clean.csv",
+    "Wednesday-workingHours._clean.csv"
+  ],
+  "original_feature_count": 70,
+  "baseline_sample_size": 300000,
+  "training_pool_size": 240000,
+  "held_out_test_size": 60000,
+  "stability_repetitions": 100,
+  "rows_per_repetition": 20000,
+  "feature_budgets": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "random_forest": {
+    "n_estimators": 100,
+    "class_weight": "balanced",
+    "n_jobs": -1,
+    "random_state": 42
+  },
+  "methods": [
+    "ANOVA",
+    "Random Forest"
+  ],
+  "stability_metrics": [
+    "Selection frequency",
+    "Jaccard similarity",
+    "Kuncheva index",
+    "Spearman rank correlation"
+  ],
+  "test_set_used": false,
+  "test_set_used_for_stability": false,
+  "target_data_used": false,
+  "preprocessing": "Median imputation based only on training-side data",
+  "runtime_seconds": 58.44852066040039,
+  "note": "Stability analysis uses only the reconstructed 240,000-row training partition from the final 300,000-row baseline sample."
+}

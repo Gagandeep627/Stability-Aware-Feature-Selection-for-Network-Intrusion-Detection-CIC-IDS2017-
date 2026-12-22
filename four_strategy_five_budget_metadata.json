@@ -1,0 +1,43 @@
+{
+  "experiment": "Final 4-method x 5-feature-budget comparison",
+  "dataset": "CIC-IDS2017",
+  "methods": [
+    "ANOVA-only",
+    "RF-only",
+    "Multi-criteria",
+    "Stability-aware multi-criteria"
+  ],
+  "feature_budgets": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "classifier": {
+    "type": "Random Forest",
+    "n_estimators": 200,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1,
+    "max_depth": null
+  },
+  "data_isolation": {
+    "model_training_rows": 192000,
+    "model_validation_rows": 48000,
+    "locked_test_rows": 60000,
+    "feature_selection_source": "192,000 model-training rows",
+    "validation_used_for_feature_selection": false,
+    "locked_test_used": false
+  },
+  "stability_aware_ranking_source": "final_stability_aware_feature_ranking.csv",
+  "stability_repetitions": 100,
+  "stability_metrics": [
+    "Selection frequency",
+    "Jaccard similarity",
+    "Kuncheva index",
+    "Spearman rank correlation"
+  ],
+  "total_configurations": 20,
+  "runtime_seconds": 166.31796836853027
+}

@@ -1,0 +1,12 @@
+metric,value
+Original feature dimensions,30
+PCA components calculated,30
+Components for 90% variance,17
+Components for 95% variance,20
+Components for 99% variance,25
+95% retained cumulative variance,0.9534864950416959
+Primary PCA component count,20
+Primary PCA dimensionality reduction (%),33.333333333333336
+Strongest class-separating component,PC10
+Strongest absolute Cohen's d,0.6228282662522262
+Strongest component effect size,Medium

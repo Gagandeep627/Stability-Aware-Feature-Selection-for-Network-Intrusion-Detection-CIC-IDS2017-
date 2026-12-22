@@ -1,0 +1,4 @@
+variance_threshold,components_required,achieved_cumulative_variance,dimensions_removed,dimensionality_reduction_percent
+90%,17,0.9018646078763641,13,43.333333333333336
+95%,20,0.9534864950416959,10,33.333333333333336
+99%,25,0.9930189394390913,5,16.666666666666668

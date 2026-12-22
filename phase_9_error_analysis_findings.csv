@@ -1,0 +1,8 @@
+metric,value
+Total test observations,60000
+Correct predictions,59897
+Misclassifications,103
+Error rate (%),0.17166666666666666
+Lowest-recall class,Infiltration
+Lowest recall,0.0
+Number of difficult classes reported,5

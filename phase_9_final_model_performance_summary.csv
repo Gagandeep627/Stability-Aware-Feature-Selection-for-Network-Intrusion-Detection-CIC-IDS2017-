@@ -1,0 +1,16 @@
+metric,value
+Original predictors,70
+Final predictors,30
+Feature reduction (%),57.14285714285714
+Test observations,60000
+Accuracy,0.9982833333333332
+Balanced Accuracy,0.8551358272488978
+Macro F1,0.8355476753849219
+Baseline Accuracy,0.9976833333333334
+Baseline Balanced Accuracy,0.8367994275390583
+Baseline Macro F1,0.8337217093005599
+Accuracy change,0.0005999999999998229
+Balanced Accuracy change,0.018336399709839468
+Macro F1 change,0.0018259660843620296
+Misclassifications,103
+Error rate (%),0.17166666666666666

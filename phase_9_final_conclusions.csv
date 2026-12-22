@@ -1,0 +1,21 @@
+finding,value
+Original predictors,70
+Final predictors,30
+Feature reduction (%),57.142857
+Final accuracy,0.998283
+Final balanced accuracy,0.855136
+Final Macro F1,0.835548
+Accuracy change,0.0006000000000000449
+Balanced accuracy change,0.018337000000000048
+Macro F1 change,0.0018259999999999943
+Test observations,60000
+Misclassifications,103
+Error rate (%),0.171667
+PCA components for 90% variance,17
+PCA components for 95% variance,20
+PCA components for 99% variance,25
+Primary PCA components,20
+Strongest PCA separation component,PC10
+Strongest PCA |Cohen's d|,0.622828
+Strongest PCA effect size,Medium
+High-stability final features,7

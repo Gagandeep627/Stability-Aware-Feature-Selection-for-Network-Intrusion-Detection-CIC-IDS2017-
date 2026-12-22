@@ -1,0 +1,97 @@
+subset,rank,feature
+top_10,1,Destination Port
+top_10,2,Packet Length Mean
+top_10,3,Flow IAT Max
+top_10,4,min_seg_size_forward
+top_10,5,Flow IAT Mean
+top_10,6,Fwd IAT Total
+top_10,7,Init_Win_bytes_backward
+top_10,8,PSH Flag Count
+top_10,9,Init_Win_bytes_forward
+top_10,10,Bwd Packets/s
+top_20,1,Destination Port
+top_20,2,Packet Length Mean
+top_20,3,Flow IAT Max
+top_20,4,min_seg_size_forward
+top_20,5,Flow IAT Mean
+top_20,6,Fwd IAT Total
+top_20,7,Init_Win_bytes_backward
+top_20,8,PSH Flag Count
+top_20,9,Init_Win_bytes_forward
+top_20,10,Bwd Packets/s
+top_20,11,Bwd Packet Length Min
+top_20,12,Flow IAT Min
+top_20,13,Active Min
+top_20,14,Bwd IAT Std
+top_20,15,Min Packet Length
+top_20,16,FIN Flag Count
+top_20,17,ACK Flag Count
+top_20,18,Flow Packets/s
+top_20,19,Bwd IAT Max
+top_20,20,Active Max
+top_30,1,Destination Port
+top_30,2,Packet Length Mean
+top_30,3,Flow IAT Max
+top_30,4,min_seg_size_forward
+top_30,5,Flow IAT Mean
+top_30,6,Fwd IAT Total
+top_30,7,Init_Win_bytes_backward
+top_30,8,PSH Flag Count
+top_30,9,Init_Win_bytes_forward
+top_30,10,Bwd Packets/s
+top_30,11,Bwd Packet Length Min
+top_30,12,Flow IAT Min
+top_30,13,Active Min
+top_30,14,Bwd IAT Std
+top_30,15,Min Packet Length
+top_30,16,FIN Flag Count
+top_30,17,ACK Flag Count
+top_30,18,Flow Packets/s
+top_30,19,Bwd IAT Max
+top_30,20,Active Max
+top_30,21,Fwd IAT Min
+top_30,22,Active Std
+top_30,23,Bwd IAT Min
+top_30,24,Idle Std
+top_30,25,Down/Up Ratio
+top_30,26,Fwd Packet Length Max
+top_30,27,Avg Fwd Segment Size
+top_30,28,SYN Flag Count
+top_30,29,Total Length of Fwd Packets
+top_30,30,URG Flag Count
+top_36,1,Destination Port
+top_36,2,Packet Length Mean
+top_36,3,Flow IAT Max
+top_36,4,min_seg_size_forward
+top_36,5,Flow IAT Mean
+top_36,6,Fwd IAT Total
+top_36,7,Init_Win_bytes_backward
+top_36,8,PSH Flag Count
+top_36,9,Init_Win_bytes_forward
+top_36,10,Bwd Packets/s
+top_36,11,Bwd Packet Length Min
+top_36,12,Flow IAT Min
+top_36,13,Active Min
+top_36,14,Bwd IAT Std
+top_36,15,Min Packet Length
+top_36,16,FIN Flag Count
+top_36,17,ACK Flag Count
+top_36,18,Flow Packets/s
+top_36,19,Bwd IAT Max
+top_36,20,Active Max
+top_36,21,Fwd IAT Min
+top_36,22,Active Std
+top_36,23,Bwd IAT Min
+top_36,24,Idle Std
+top_36,25,Down/Up Ratio
+top_36,26,Fwd Packet Length Max
+top_36,27,Avg Fwd Segment Size
+top_36,28,SYN Flag Count
+top_36,29,Total Length of Fwd Packets
+top_36,30,URG Flag Count
+top_36,31,Total Length of Bwd Packets
+top_36,32,Fwd Packet Length Min
+top_36,33,Flow Bytes/s
+top_36,34,Bwd IAT Total
+top_36,35,Bwd Packet Length Mean
+top_36,36,Max Packet Length

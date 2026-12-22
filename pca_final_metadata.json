@@ -1,0 +1,17 @@
+{
+    "original_feature_count": 30,
+    "pca_components_calculated": 30,
+    "components_for_90_percent": 17,
+    "components_for_95_percent": 20,
+    "components_for_99_percent": 25,
+    "variance_at_90_percent": 0.9018646078763641,
+    "variance_at_95_percent": 0.9534864950416959,
+    "variance_at_99_percent": 0.9930189394390913,
+    "primary_variance_threshold": 0.95,
+    "primary_component_count": 20,
+    "primary_dimensionality_reduction_percent": 33.333333333333336,
+    "strongest_separating_component": "PC10",
+    "strongest_absolute_cohens_d": 0.6228282662522262,
+    "strongest_effect_size": "Medium",
+    "held_out_baseline_test_set_used": false
+}

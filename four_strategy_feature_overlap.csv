@@ -1,0 +1,21 @@
+method,feature_count,jaccard_vs_final30,overlap_count
+ANOVA-only,10,0.0,0
+ANOVA-only,20,0.1111111111111111,5
+ANOVA-only,30,0.2765957446808511,13
+ANOVA-only,40,0.42857142857142855,21
+ANOVA-only,50,0.5094339622641509,27
+RF-only,10,0.2903225806451613,9
+RF-only,20,0.25,10
+RF-only,30,0.2765957446808511,13
+RF-only,40,0.32075471698113206,17
+RF-only,50,0.3333333333333333,20
+Multi-criteria,10,0.3333333333333333,10
+Multi-criteria,20,0.6666666666666666,20
+Multi-criteria,30,1.0,30
+Multi-criteria,40,0.75,30
+Multi-criteria,50,0.6,30
+Stability-aware multi-criteria,10,0.25,8
+Stability-aware multi-criteria,20,0.25,10
+Stability-aware multi-criteria,30,0.3333333333333333,15
+Stability-aware multi-criteria,40,0.48936170212765956,23
+Stability-aware multi-criteria,50,0.6,30

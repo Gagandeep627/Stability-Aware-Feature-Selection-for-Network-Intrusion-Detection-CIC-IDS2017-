@@ -1,0 +1,29 @@
+metric,value
+Original predictors,70
+Final predictors,30
+Features removed,40
+Feature reduction (%),57.14285714285714
+Final test observations,60000
+Final correct predictions,59897
+Final misclassifications,103
+Final error rate (%),0.17166666666666666
+Baseline Accuracy,0.9976833333333334
+Final Accuracy,0.9982833333333332
+Accuracy change,0.0005999999999998229
+Baseline Balanced Accuracy,0.8367994275390583
+Final Balanced Accuracy,0.8551358272488978
+Balanced Accuracy change,0.018336399709839468
+Baseline Macro F1,0.8337217093005599
+Final Macro F1,0.8355476753849219
+Macro F1 change,0.0018259660843620296
+PCA input dimensions,30
+PCA components calculated,30
+PCA components for 90% variance,17
+PCA components for 95% variance,20
+PCA components for 99% variance,25
+Repeated stability samples,5
+Rows per stability sample,50000
+Final stable-feature candidates,30
+Final model,Random Forest
+Final model trees,200
+Random state,42

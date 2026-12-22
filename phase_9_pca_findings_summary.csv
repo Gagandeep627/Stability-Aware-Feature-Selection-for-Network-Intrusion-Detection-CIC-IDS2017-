@@ -1,0 +1,17 @@
+metric,value
+Original PCA dimensions,30
+PCA components calculated,30
+Components for 90% variance,17
+90% retained variance,0.901864607876364
+90% dimensionality reduction (%),43.333333333333336
+Components for 95% variance,20
+95% retained variance,0.953486495041696
+95% dimensionality reduction (%),33.33333333333333
+Components for 99% variance,25
+99% retained variance,0.9930189394390913
+99% dimensionality reduction (%),16.666666666666664
+Primary PCA retention level,95%
+Primary PCA component count,20
+Strongest separating component,PC10
+Strongest absolute Cohen's d,0.6228282662522262
+Strongest effect size,Medium

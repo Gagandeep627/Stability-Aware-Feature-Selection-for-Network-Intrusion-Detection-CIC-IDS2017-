@@ -1,0 +1,24 @@
+true_label,predicted_label,count
+BENIGN,Bot,39
+BENIGN,PortScan,22
+BENIGN,DoS Hulk,21
+Web Attack � XSS,Web Attack � Brute Force,8
+BENIGN,Web Attack � XSS,7
+BENIGN,DoS Slowhttptest,6
+Web Attack � Brute Force,Web Attack � XSS,6
+BENIGN,DDoS,4
+Bot,BENIGN,4
+DoS Hulk,BENIGN,3
+DoS Slowhttptest,BENIGN,3
+DDoS,BENIGN,2
+DoS Slowhttptest,DoS slowloris,2
+PortScan,DoS Hulk,2
+DoS Hulk,DoS GoldenEye,2
+BENIGN,DoS slowloris,1
+Heartbleed,BENIGN,1
+Web Attack � Sql Injection,Web Attack � Brute Force,1
+DoS slowloris,BENIGN,1
+Infiltration,BENIGN,1
+Web Attack � Brute Force,Web Attack � Sql Injection,1
+BENIGN,DoS GoldenEye,1
+DoS GoldenEye,BENIGN,1

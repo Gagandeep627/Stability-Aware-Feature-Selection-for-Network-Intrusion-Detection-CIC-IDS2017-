@@ -1,0 +1,9 @@
+metric,value
+Original predictors,70.0
+Final selected predictors,30.0
+Features removed,40.0
+Feature reduction (%),57.14285714285714
+Multi-criteria ranking predictors,70.0
+Final stability profiles,30.0
+High-stability final features,7.0
+Stability/final-selection overlap,7.0

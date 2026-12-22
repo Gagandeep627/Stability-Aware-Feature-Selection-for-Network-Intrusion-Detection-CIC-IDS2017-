@@ -1,0 +1,32 @@
+true_label,predicted_label,count
+BENIGN,PortScan,801
+BENIGN,DoS Hulk,378
+DoS Hulk,BENIGN,194
+DDoS,BENIGN,94
+SSH-Patator,BENIGN,58
+DoS slowloris,BENIGN,45
+DoS GoldenEye,BENIGN,36
+Bot,BENIGN,32
+Web Attack � Brute Force,BENIGN,32
+BENIGN,DDoS,23
+FTP-Patator,BENIGN,21
+DoS Slowhttptest,BENIGN,19
+BENIGN,DoS Slowhttptest,17
+Web Attack � XSS,BENIGN,14
+PortScan,BENIGN,11
+BENIGN,DoS GoldenEye,10
+DoS Hulk,DDoS,10
+BENIGN,FTP-Patator,8
+Bot,PortScan,8
+DoS Slowhttptest,DoS slowloris,5
+DoS slowloris,FTP-Patator,4
+DoS slowloris,DoS Slowhttptest,2
+Web Attack � Sql Injection,BENIGN,2
+BENIGN,DoS slowloris,2
+PortScan,DoS Hulk,2
+Infiltration,BENIGN,2
+BENIGN,Heartbleed,1
+BENIGN,Web Attack � Brute Force,1
+FTP-Patator,DoS Hulk,1
+DDoS,DoS Hulk,1
+BENIGN,SSH-Patator,1

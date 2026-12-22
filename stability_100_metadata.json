@@ -1,0 +1,36 @@
+{
+  "experiment": "100-repetition feature-selection stability analysis",
+  "dataset": "CIC-IDS2017",
+  "original_feature_count": 70,
+  "canonical_sample_size": 300000,
+  "development_pool_size": 240000,
+  "model_training_pool_size": 192000,
+  "model_validation_pool_size": 48000,
+  "locked_test_size": 60000,
+  "stability_repetitions": 100,
+  "rows_per_repetition": 20000,
+  "feature_budgets": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "stability_methods": [
+    "ANOVA",
+    "Random Forest"
+  ],
+  "stability_metrics": [
+    "Selection frequency",
+    "Jaccard similarity",
+    "Kuncheva index",
+    "Spearman rank correlation"
+  ],
+  "feature_selection_source": "192,000 model-training rows only",
+  "validation_used_for_stability": false,
+  "locked_test_used_for_stability": false,
+  "weighted_50_50_formula_used": false,
+  "final_ranking_rule": "Cross-method mean selection frequency; multi-criteria score may be used later as a tie-breaker",
+  "total_runtime_seconds": 65.25561308860779,
+  "canonical_split_file": "canonical_experiment_split_metadata.json"
+}
